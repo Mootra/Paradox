@@ -1,0 +1,230 @@
+{
+  "legacy": {
+    "entrant3_trimmed_sha256": "59e596b7c259b1d74d13e3f6bb2d62c165f7c74c36963c58d3a0d26997670816",
+    "v3_archive_trimmed_sha256": "a199e1aa5e846d0d4bd4c13631ed08bbd2b03d246bf2cf718af6825a96f85d01",
+    "v41_sha256": "86d5357ab6bbe6b8244d44990631cfb9479f1ebf9e22c318fdf6140ce41c9501"
+  },
+  "compact": {
+    "engine": "818c74641e85b2bc1120a0aac38b9bbe2ed5f2c0380b537dd4cac29918c00fb2",
+    "sha256": "dc2bfe9f31375b9f905de6be5144436198a5831e79739b01cd7ae73d9de1a95f",
+    "baseline": "86d5357ab6bbe6b8244d44990631cfb9479f1ebf9e22c318fdf6140ce41c9501",
+    "parity": {
+      "hash": "dc2bfe9f31375b9f905de6be5144436198a5831e79739b01cd7ae73d9de1a95f",
+      "source": "7215c2d6008889743b6143a8fb14882707b4e2729b0ad8970aa7c65ae5308805",
+      "raw": "4d97d13deee279bd2e9fe532f7032679591940d562c33703300a96fec55bde43",
+      "pairs": 608,
+      "main": 181460,
+      "all": 642315,
+      "groups": {
+        "parity": 512,
+        "ff": 24,
+        "team": 24,
+        "ffa": 48
+      }
+    },
+    "two_args": {
+      "base": "dc2bfe9f31375b9f905de6be5144436198a5831e79739b01cd7ae73d9de1a95f",
+      "sha256": "54ae519541a4a986cf728b38fd762fae825a5c6ffc1a462a674c66fce19753e0",
+      "bytes": 97913,
+      "raw": "552b75816d5e2d32b6ad45a5ed89affa7ba6ac820c9c29f5acc9daa534315cf2",
+      "pairs": 224,
+      "frames": 67650,
+      "all": 213842
+    },
+    "node_ms": {
+      "games": 488,
+      "firstMax": 1.443,
+      "n": 157039,
+      "avg": 0.09033,
+      "p99": 0.412,
+      "p999": 0.762,
+      "max": 3.883,
+      "over": 0,
+      "slow": []
+    }
+  },
+  "rl": {
+    "engine": "818c74641e85b2bc1120a0aac38b9bbe2ed5f2c0380b537dd4cac29918c00fb2",
+    "actor_parameters": 317125,
+    "temperature": 0.16,
+    "training_decisions": 240010935,
+    "checkpoints": {
+      "V6": {
+        "step": 180013621,
+        "pt_sha256": "11f871fb13a9b33b11dda1f2f38c9fed96d13369807172df578782c96db45aa7",
+        "js_sha256": "ff9fbbcf36925e708466c40726529284023c5a10dfede1688bdef2a4ecac554b"
+      },
+      "V6.1": {
+        "step": 200407937,
+        "pt_sha256": "2be76fdf50d3d4bcf50857339ea92b219de6559a0a86d9cc7d780a13815aec4a",
+        "js_sha256": "a54f6975db1590475e28a5810902e670d4b22cea794e9ddd064c90a9ad5687e7"
+      }
+    },
+    "selection": {
+      "ranking": [
+        "P200",
+        "P240",
+        "V6",
+        "P220"
+      ],
+      "trial": "P200",
+      "data": {
+        "V6": {
+          "duel": 466,
+          "self_duel": 6,
+          "silent_duel": 5,
+          "team": 54,
+          "ffa": 6,
+          "score": 0.5837142857142856,
+          "self": 10,
+          "eligible": true,
+          "step": 180
+        },
+        "P200": {
+          "duel": 466,
+          "self_duel": 6,
+          "silent_duel": 7,
+          "team": 61,
+          "ffa": 7,
+          "score": 0.6091904761904762,
+          "self": 12,
+          "eligible": true,
+          "step": 200
+        },
+        "P220": {
+          "duel": 472,
+          "self_duel": 6,
+          "silent_duel": 8,
+          "team": 57,
+          "ffa": 4,
+          "score": 0.5824285714285714,
+          "self": 15,
+          "eligible": true,
+          "step": 220
+        },
+        "P240": {
+          "duel": 468,
+          "self_duel": 8,
+          "silent_duel": 8,
+          "team": 53,
+          "ffa": 7,
+          "score": 0.589952380952381,
+          "self": 15,
+          "eligible": true,
+          "step": 240
+        }
+      }
+    },
+    "quantization": {
+      "states": 2048,
+      "eligible": 1275,
+      "quant_control_mae": 0.001351785147562623,
+      "quant_control_p99": 0.01896696723997593,
+      "fire_sign_changed": 0,
+      "js_max": 1.33514404296875e-05,
+      "js_mean": 9.74735172576402e-08
+    },
+    "legacy_test": {
+      "trials": 192,
+      "immediate": {
+        "near": 192,
+        "muzzle": 0,
+        "single": 0,
+        "open": 0,
+        "cooldown": 0,
+        "ammo": 0,
+        "noff": 0,
+        "ff": 0,
+        "ffmoving": 0,
+        "ownbounce": 0,
+        "friend": 0,
+        "danger": 0,
+        "dead": 0,
+        "end": 0
+      },
+      "failed": "single"
+    },
+    "v61_chrome": {
+      "sha": "a54f6975db1590475e28a5810902e670d4b22cea794e9ddd064c90a9ad5687e7",
+      "rows": [
+        {
+          "n": 1800,
+          "max": 2.899999976158142,
+          "over5": 0
+        },
+        {
+          "n": 1800,
+          "max": 4.100000023841858,
+          "over5": 0
+        },
+        {
+          "n": 1800,
+          "max": 5.200000047683716,
+          "over5": 1
+        }
+      ]
+    }
+  },
+  "hybrid": {
+    "parameters": 822275,
+    "upstream": 261501,
+    "seed": 271828,
+    "train": 449115,
+    "validation": 36181,
+    "epoch": 30,
+    "engine": "d6d54104d5431115acfa0060d49483e06d382abc0288a227ddcfbcbce3a96d2e",
+    "port": "50f1102832814387b0434c8e824b5a311338bec154455713301d83f6faf463f4",
+    "xl": "8a6b979b72b0e2311bcbc61fd4d7261b555fa4b679ca500039a1386c61c9d3e2",
+    "original": "96d48cdfcd9a86e6cdcb841af5f6da173f47aa7e26a7fd167b80292a11bad83c",
+    "adapter": "4b932bc75c6e30dfd85325f231eafeaa1450b5894aefefe415feb6429df32645",
+    "node_ms": {
+      "XL": {
+        "n": 7474,
+        "mean": 0.807550508429217,
+        "p99": 1.2081000000007407,
+        "max": 5.5518,
+        "over5": 1
+      },
+      "Port": {
+        "n": 7474,
+        "mean": 0.1844531576130542,
+        "p99": 0.49459999999999127,
+        "max": 1.6134000000001834,
+        "over5": 0
+      }
+    }
+  },
+  "v7_candidate_a": {
+    "hash": "ee339ceadb4f60c23238f5655dc4f98f3925a374c11a91349823e3834aed55ac",
+    "frames": 1974,
+    "calls": 11844,
+    "engine": "d6d54104d5431115acfa0060d49483e06d382abc0288a227ddcfbcbce3a96d2e"
+  },
+  "v5": {
+    "sha256": "9979e9457f709437c6b2dbd307299c54cf7a0daa5406e4bea24e43114c2083bd",
+    "tracking": {
+      "widths": [
+        48,
+        64,
+        48,
+        16
+      ],
+      "rows": 1449052,
+      "train": 1275500,
+      "valid": 173552,
+      "networkSha256": "b86f9bea06c43a9e6683a0462566a26e4d4b676f816658ba7efd4c1a5a49d9dc"
+    },
+    "policy": {
+      "widths": [
+        48,
+        48,
+        32,
+        16
+      ],
+      "rows": 31899,
+      "train": 27986,
+      "valid": 3913,
+      "networkSha256": "225009cff8cad56d53c624a8a8492e3ab1d24b5ab431aebe7df0fbc5788e5f41"
+    }
+  }
+}
