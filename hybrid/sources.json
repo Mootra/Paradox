@@ -1,0 +1,9 @@
+{
+  "commit": "888c7b6776dde5b772b8fcdbc2c281e6054159ca",
+  "files": {
+    "LICENSE": "3c39be15f7e80e593bc53d31d562625ac040357ff543dff1b628a474156c5705",
+    "viewer/assets/hybrid.json": "05e69111a975ce7df69ee52678eb46716f448171f3c620f09d0e182f4002952c",
+    "viewer/assets/hybrid.bin": "96d48cdfcd9a86e6cdcb841af5f6da173f47aa7e26a7fd167b80292a11bad83c",
+    "viewer/assets/hybrid-parity.json": "405c7acc64a28b2eae5403a4816626ae8c45dc43062fad5dcc270a795716ccce"
+  }
+}
