@@ -1,0 +1,10 @@
+* text=auto eol=lf
+*.npz binary
+models/** -text
+archive/** -text
+hybrid/*.js -text
+hybrid/*.inc -text
+hybrid/*.json -text
+hybrid/LICENSE.upstream -text
+rl/*.js -text
+evidence/*.csv -text
