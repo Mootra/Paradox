@@ -2,7 +2,7 @@
 
 迷宫坦克游戏的单文件 JavaScript 策略。从规则寻路、小型运动预测器到循环强化学习，仓库保留了可以直接运行的版本、模型参数，以及能从逐局记录复算的实验结果。
 
-**[阅读发展史](docs/HISTORY.md)** · [分批成绩](evidence/RESULTS.md) · [接口示例](examples/step.cjs) · [RL 浮点权重](rl/README.md) · [Hybrid 构建](hybrid/README.md)
+**[阅读发展史](docs/HISTORY.md)** · [C++ 本地测评](benchmark/README.md) · [分批成绩](evidence/RESULTS.md) · [接口示例](examples/step.cjs) · [RL 浮点权重](rl/README.md) · [Hybrid 构建](hybrid/README.md)
 
 ## 选一个版本
 
@@ -26,6 +26,17 @@ node tools/check.cjs
 ```
 
 每局为每名玩家创建独立的 `memory = {}`，跨帧复用。每个决策帧调用 `update(world, me, memory)`，返回 `{ move, turn, shoot }`。前两项是 −1 到 1 的数，最后一项是布尔值。旧接口把 `me` 放进第一个参数。完整字段和合成局面见[最小示例](examples/step.cjs)。RL 有采样，同一输入可返回不同动作。
+
+## 本地批量测评
+
+[测评器](benchmark/README.md)沿用固定版本的 game-benchmark 引擎，用 C++ 加速网络推理，支持多线程循环赛、近身开局、组队和混战。在同一台机器的两个工作线程上，V6.1 对 V6 的 24 场对局耗时中位数从 9.98 秒降至 2.31 秒。纯规则策略继续使用 JS。[分场景计时与限制](benchmark/PERFORMANCE.md)
+
+按[首次安装说明](benchmark/README.md)准备好引擎和编译环境后，在仓库根目录运行以下命令。第一条跑 64 场换边对局，第二条逐局核对 JS 和 C++ 模式下的动作、状态摘要与成绩。
+
+```sh
+node benchmark/cli.cjs --bots "v6.1,v5.1" --maps 32 --workers 4
+node benchmark/cli.cjs --bots "v6.1,v6" --maps 12 --seed 926012 --workers 2 --warmup 4 --rounds 4 --compare
+```
 
 ## 如何理解胜率
 
