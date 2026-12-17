@@ -1,6 +1,6 @@
 # Paradox 本地测评
 
-[回到项目](../README.md) · [计时与复现](PERFORMANCE.md) · [C++ 核心](kernels.cpp) · [回归用例](test.cjs) · [当前局限](../docs/HISTORY.md#当前局限)
+[回到项目](../README.md) · [自训练与算力架构](../docs/TRAINING.md) · [计时与复现](PERFORMANCE.md) · [C++ 核心](kernels.cpp) · [回归用例](test.cjs) · [当前局限](../docs/HISTORY.md#当前局限)
 
 用固定地图比较策略。赛场来自 [huxint/game-benchmark 的固定提交](https://github.com/huxint/game-benchmark/tree/b312f7ab5fed889d0d29a603abe4200977c2de5e/src/engine)，与 Paradox V7 开发时保存的五个引擎源文件一致。沿用它的地图生成、碰撞、命令校验和胜负判定，C++ 加速策略中的神经网络计算。对局在本机运行，不会向赛场提交代码或成绩。
 

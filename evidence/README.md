@@ -1,6 +1,6 @@
 # 如何复核实验
 
-[查看结果](RESULTS.md) · [版本与训练摘要](experiments.json) · [发展史](../docs/HISTORY.md) · [当前局限](../docs/HISTORY.md#当前局限)
+[查看结果](RESULTS.md) · [版本与训练摘要](experiments.json) · [发展史](../docs/HISTORY.md) · [自训练与算力架构](../docs/TRAINING.md) · [当前局限](../docs/HISTORY.md#当前局限)
 
 ## 可以验证什么
 

@@ -1,6 +1,6 @@
 # 第一代 RL（R1）：从浮点策略到单文件 JS
 
-[回到项目](../README.md) · [选型与评测](../docs/HISTORY.md) · [当前局限](../docs/HISTORY.md#当前局限) · [实验摘要](../evidence/experiments.json)
+[回到项目](../README.md) · [自训练与算力架构](../docs/TRAINING.md) · [选型与评测](../docs/HISTORY.md) · [当前局限](../docs/HISTORY.md#当前局限) · [实验摘要](../evidence/experiments.json)
 
 本目录仅保存**第一代循环 RL（`R1`：`V6` 与 `V6.1`）**的浮点策略张量与导出代码。后续于 `2026-12-17` 开展的第二代纯 RL 1v1 路线 `R2A`（`1,861,098` 参 Actor，Transformer + `GRU-384`）位于独立本地目录，其架构、进度与局限见[发展史](../docs/HISTORY.md)，权重与训练代码暂未随本仓库分发。
 
